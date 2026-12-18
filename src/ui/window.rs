@@ -125,7 +125,7 @@ impl OrbitWindow {
         let window = ApplicationWindow::builder()
             .application(app)
             .default_width(420)
-            .default_height(500)
+            .default_height(350) // ORBIT-CORE: Fensterhöhe von 500 auf 350 reduziert
             .resizable(false)
             .decorated(false)
             .build();
@@ -135,7 +135,7 @@ impl OrbitWindow {
         window.set_layer(Layer::Overlay);
         window.set_keyboard_mode(KeyboardMode::None);
         window.set_exclusive_zone(0);
-        window.set_default_size(420, 500);
+        window.set_default_size(420, 350); // ORBIT-CORE: kompakte Fenstergröße festgelegt (420,500 zu ...)
         
         window.add_css_class("background");
         
@@ -184,7 +184,7 @@ impl OrbitWindow {
         stack.add_named(device_list.widget(), Some("bluetooth"));
         stack.add_named(vpn_list.widget(), Some("vpn"));
         stack.set_visible_child_name("wifi");
-        stack.set_size_request(400, 350);
+        stack.set_size_request(400, 200); // ORBIT-CORE: Mindesthöhe von 350 auf 200 reduziert 
         
         main_box.append(&stack);
         
