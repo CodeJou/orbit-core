@@ -38,7 +38,7 @@ impl DeviceList {
             .vexpand(true)
             .hexpand(true)
             .hscrollbar_policy(gtk::PolicyType::Never)
-            .min_content_height(280)
+            .min_content_height(120) // ORBIT-CORE: Bluetooth-Mindestinhaltsgröße von 280 auf 120 reduziert
             .css_classes(["orbit-scrolled"])
             .build();
         
