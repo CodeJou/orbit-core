@@ -75,8 +75,8 @@ impl NetworkList {
         });
         search_entry.add_controller(esc_handler);
 
-        search_box.append(&search_entry);
-        container.append(&search_box);
+        search_box.append(&search_entry); 
+//        container.append(&search_box); // ORBIT-CORE: WLAN-Suchfunktion ausgeblendet
         
         let scrolled = gtk::ScrolledWindow::builder()
             .vexpand(true)

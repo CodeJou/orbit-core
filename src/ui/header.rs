@@ -83,8 +83,8 @@ impl Header {
             .valign(gtk::Align::Center)
             .build();
         
-        title_row.append(&logo_container);
-        title_row.append(&title);
+//        title_row.append(&logo_container); // ORBIT-CORE: Logo ausgeblendet
+//        title_row.append(&title); // ORBIT-CORE: Schriftzug ausgeblendet
         title_row.append(&power_box);
         title_row.append(&wired_button);
         
