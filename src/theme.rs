@@ -192,9 +192,10 @@ impl Theme {
 .orbit-panel {{
     background-color: {panel_bg};
     background-image: linear-gradient(to bottom, rgba(255, 255, 255, 0.05), transparent);
-    border: 1px solid rgba(255, 255, 255, 0.15);
-    border-radius: 16px;
+    border: none; /* ORBIT-CORE: Außenrahmen entfernt */
+    border-radius: 0px;
     color: {fg};
+	font-family: 'Share Tech Mono', monospace; /* ORBIT-CORE: Zentrale Schriftart festgelegt */
     padding: 8px;
     margin: 0;
 }}
@@ -204,21 +205,21 @@ window {{
     background-color: transparent;
     box-shadow: none;
     border: none;
-    border-radius: 16px;
+    border-radius: 0px;
 }}
 
 .background {{
     background-color: transparent;
     background-image: none;
-    border-radius: 16px;
+    border-radius: 0px;
 }}
 
 /* Header */
 .orbit-header {{
     background-color: {section_bg};
     background-image: linear-gradient(to bottom, rgba(255, 255, 255, 0.03), transparent);
-    border-bottom: 1px solid {separator};
-    border-radius: 16px 16px 0 0;
+    border-bottom: 0px solid {separator};
+    border-radius: 0px 0px 0 0;
     margin: -8px -8px 8px -8px;
     padding: 8px 8px 8px 8px;
 }}
@@ -673,8 +674,8 @@ window switch.orbit-toggle-switch:checked:not(:backdrop) slider {{
     font-size: 10px;
     color: {fg};
     opacity: 0.75;
-    font-family: monospace;
-}}
+	/* ORBIT-CORE: Schriftart wird im Hauptpanel übernommen */
+  }}
 
 .orbit-dns-header {{
     background-color: {card_bg};

@@ -125,7 +125,7 @@ impl OrbitWindow {
         let window = ApplicationWindow::builder()
             .application(app)
             .default_width(420)
-            .default_height(350) // ORBIT-CORE: Fensterhöhe von 500 auf 350 reduziert
+            .default_height(360) // ORBIT-CORE: Fensterhöhe von 500 auf 350 reduziert
             .resizable(false)
             .decorated(false)
             .build();
@@ -135,7 +135,7 @@ impl OrbitWindow {
         window.set_layer(Layer::Overlay);
         window.set_keyboard_mode(KeyboardMode::None);
         window.set_exclusive_zone(0);
-        window.set_default_size(420, 350); // ORBIT-CORE: kompakte Fenstergröße festgelegt (420,500 zu ...)
+        window.set_default_size(420, 360); // ORBIT-CORE: kompakte Fenstergröße festgelegt (420,500 zu ...)
         
         window.add_css_class("background");
         
